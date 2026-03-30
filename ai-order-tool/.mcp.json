@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-order-processor": {
+      "command": "python",
+      "args": ["mcp_start.py"],
+      "cwd": "C:/Users/jiangyeting/.claude/skills/organize-external-list/ai-order-tool"
+    }
+  }
+}

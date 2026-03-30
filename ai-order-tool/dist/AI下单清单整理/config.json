@@ -1,0 +1,13 @@
+{
+  "input_template": "config/input_template.xlsx",
+  "output_template": "config/output_template.xlsx",
+  "category_file": "config/categories.json",
+  "theme": "litera",
+  "check_config": {
+    "名称": [],
+    "编号": [],
+    "材质": [],
+    "表面处理": [],
+    "备注": []
+  }
+}
