@@ -1,0 +1,26 @@
+{
+  "theme_name": "litera",
+  "fonts": {
+    "title": ["微软雅黑", 14, "bold"],
+    "heading": ["微软雅黑", 11, "bold"],
+    "normal": ["微软雅黑", 10],
+    "small": ["微软雅黑", 8],
+    "monospace": ["Consolas", 9]
+  },
+  "colors": {
+    "primary": "#2d7be5",
+    "success": "#1a7d1a",
+    "error": "#cc0000",
+    "warning": "#b87800",
+    "info": "#1a1aff",
+    "muted": "#888888"
+  },
+  "sizes": {
+    "entry_width": 44,
+    "log_width": 52,
+    "log_height": 14,
+    "window_width": 680,
+    "window_height": 720
+  },
+  "app_title": "下单清单整理工具"
+}

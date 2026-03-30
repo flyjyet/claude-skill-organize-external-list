@@ -1,0 +1,228 @@
+{
+  "valid_projects": [
+    "TS1000",
+    "TS2000",
+    "V15",
+    "V20"
+  ],
+  "common_materials": [
+    "6061",
+    "SUS304",
+    "POM",
+    "45",
+    "PEEK",
+    "ABS"
+  ],
+  "column_rename": {
+    "编号": "图号"
+  },
+  "cad_extensions": [
+    ".dwg",
+    ".pdf",
+    ".step",
+    ".stp"
+  ],
+  "cad_type_aliases": {
+    "STP": [
+      "stp",
+      "step"
+    ],
+    "PDF": [
+      "pdf"
+    ],
+    "DWG": [
+      "dwg"
+    ]
+  },
+  "category_required_cad": {
+    "加工件": [
+      "PDF",
+      "STP",
+      "DWG"
+    ],
+    "钣金": [
+      "PDF",
+      "STP",
+      "DWG"
+    ],
+    "塑料件": [
+      "STP"
+    ],
+    "外购件": []
+  },
+  "char_classes": {
+    "中文": "\\u4e00-\\u9fff\\u3400-\\u4dbf",
+    "英文": "A-Za-z",
+    "数字": "0-9",
+    "空格": " ",
+    "横线": "\\-",
+    "下划线": "_",
+    "斜杠": "/",
+    "点": "\\.",
+    "括号": "\\(\\)\\[\\]（）",
+    "其他符号": "\\+×\\*#@&"
+  },
+  "field_check_rules": {
+    "项目号": {
+      "加工件": {
+        "required": false,
+        "blacklist": false,
+        "unique": false
+      },
+      "钣金": {
+        "required": false,
+        "blacklist": false,
+        "unique": false
+      },
+      "塑料件": {
+        "required": false,
+        "blacklist": false,
+        "unique": false
+      },
+      "外购件": {
+        "required": false,
+        "blacklist": false,
+        "unique": false
+      }
+    },
+    "名称": {
+      "加工件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "钣金": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "塑料件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "外购件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      }
+    },
+    "编号": {
+      "加工件": {
+        "required": true,
+        "blacklist": true,
+        "unique": true
+      },
+      "钣金": {
+        "required": true,
+        "blacklist": true,
+        "unique": true
+      },
+      "塑料件": {
+        "required": true,
+        "blacklist": true,
+        "unique": true
+      },
+      "外购件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      }
+    },
+    "数量": {
+      "加工件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "钣金": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "塑料件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "外购件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      }
+    },
+    "材质": {
+      "加工件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "钣金": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "塑料件": {
+        "required": true,
+        "blacklist": true,
+        "unique": false
+      },
+      "外购件": {
+        "required": false,
+        "blacklist": true,
+        "unique": false
+      }
+    },
+    "表面处理": {
+      "加工件": {
+        "required": false,
+        "blacklist": true,
+        "unique": false
+      },
+      "钣金": {
+        "required": false,
+        "blacklist": true,
+        "unique": false
+      },
+      "塑料件": {
+        "required": false,
+        "blacklist": true,
+        "unique": false
+      },
+      "外购件": {
+        "required": false,
+        "blacklist": true,
+        "unique": false
+      }
+    },
+    "备注": {
+      "加工件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "钣金": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "塑料件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      },
+      "外购件": {
+        "required": true,
+        "blacklist": false,
+        "unique": false
+      }
+    }
+  },
+  "output_naming": {
+    "date_format": "%m%d",
+    "date_name_sep": " ",
+    "name_reason_sep": "",
+    "reason_category_sep": "——",
+    "output_folder": "输出"
+  }
+}

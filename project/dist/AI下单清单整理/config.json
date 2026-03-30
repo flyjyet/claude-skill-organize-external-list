@@ -1,0 +1,38 @@
+{
+  "input_template": "assets/input_template.xlsx",
+  "output_template": "assets/output_template.xlsx",
+  "category_file": "assets/categories.json",
+  "theme": "litera",
+  "check_config": {
+    "名称": [
+      "空格",
+      "横线",
+      "下划线",
+      "斜杠",
+      "点",
+      "括号",
+      "其他符号"
+    ],
+    "编号": [
+      "下划线"
+    ],
+    "材质": [
+      "下划线",
+      "点",
+      "括号",
+      "其他符号"
+    ],
+    "表面处理": [
+      "英文",
+      "数字",
+      "空格",
+      "横线",
+      "下划线",
+      "斜杠",
+      "点",
+      "括号",
+      "其他符号"
+    ],
+    "备注": []
+  }
+}
